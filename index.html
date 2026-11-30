@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEX DRIFT v2 // Time-Attack & Ghost Sim</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="sim-container">
+    <div class="hud-top">
+      <div class="brand">APEX DRIFT <span>v2.0</span></div>
+      <div class="car-select">
+        <button class="car-btn active" id="btn-jdm" onclick="selectCar('jdm')">GT-R NISMO</button>
+        <button class="car-btn" id="btn-muscle" onclick="selectCar('muscle')">VIPER V8</button>
+        <button class="car-btn" id="btn-hyper" onclick="selectCar('hyper')">APEX GT</button>
+        <button id="clear-skids">RESET TRACK</button>
+        <button id="reset-pb">CLEAR PB</button>
+      </div>
+    </div>
+
+    <canvas id="track"></canvas>
+
+    <div class="hud-bottom">
+      <div class="gauge">
+        <div>SPEED: <span class="speed-val" id="speed-val">0</span> KM/H</div>
+        <div style="font-size: 0.75rem; color: #38bdf8; margin-top: 4px;">NITRO [SHIFT]</div>
+        <div class="nitro-track"><div class="nitro-fill" id="nitro-fill"></div></div>
+      </div>
+
+      <div class="gauge" style="text-align: center;">
+        <div>LAP <span id="lap-count">1</span> • TIME: <span id="lap-time" style="color:#00ff88; font-weight:bold;">0.00s</span></div>
+        <div style="margin-top: 4px; font-size: 0.9rem; color: #facc15;">BEST LAP: <span id="best-time">--.--s</span></div>
+      </div>
+
+      <div class="gauge" style="text-align: right;">
+        <div>DRIFT POINTS</div>
+        <div class="drift-val" id="drift-val">0</div>
+      </div>
+    </div>
+  </div>
+  <script src="js/simulator.js"></script>
+</body>
+</html>
