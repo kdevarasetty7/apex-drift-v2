@@ -1,0 +1,29 @@
+{
+  "jdm": {
+    "name": "GT-R NISMO",
+    "color": "#00f3ff",
+    "maxSpeed": 8.5,
+    "accel": 0.24,
+    "turnSpeed": 0.055,
+    "driftGrip": 0.94,
+    "nitroPower": 1.45
+  },
+  "muscle": {
+    "name": "VIPER V8",
+    "color": "#ff2a6d",
+    "maxSpeed": 9.8,
+    "accel": 0.3,
+    "turnSpeed": 0.045,
+    "driftGrip": 0.96,
+    "nitroPower": 1.6
+  },
+  "hyper": {
+    "name": "APEX GT",
+    "color": "#facc15",
+    "maxSpeed": 11.2,
+    "accel": 0.35,
+    "turnSpeed": 0.062,
+    "driftGrip": 0.91,
+    "nitroPower": 1.5
+  }
+}
