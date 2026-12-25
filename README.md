@@ -1,4 +1,4 @@
-# APEX DRIFT v2.0 — Time-Attack & Ghost Replay Simulator
+# APEX DRIFT v2.0 | Time-Attack & Ghost Replay Simulator (v3.0 is expected to come soon)
 
 Version 2.0 expands the 2D drift physics engine with a competitive time-attack mode, holographic Personal Best (PB) ghost replays, and rechargeable Nitro Boost.
 
