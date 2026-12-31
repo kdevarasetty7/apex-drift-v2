@@ -10,4 +10,4 @@ Version 2.0 expands the 2D drift physics engine with a competitive time-attack m
 ## Controls
 - **W / A / S / D** or **Arrow Keys** — Drive & Steer
 - **Spacebar** -> Handbrake Drift
-- **Shift** > Nitro Boost
+- **Shift** -> Nitro Boost
