@@ -11,3 +11,5 @@ Version 2.0 expands the 2D drift physics engine with a competitive time-attack m
 - **W / A / S / D** or **Arrow Keys** — Drive & Steer
 - **Spacebar** -> Handbrake Drift
 - **Shift** -> Nitro Boost
+
+NOTE: The styling of the racetracks where influenced through Gemini AI
